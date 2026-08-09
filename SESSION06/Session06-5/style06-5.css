@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+header {
+    height: 48px;
+
+    background-color: #4caf50;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 17px;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+
+/* HERO */
+
+.hero {
+    height: 338px;
+
+    background-color: #f5f5f5;
+
+    text-align: center;
+
+    padding-top: 115px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background-color: #4caf50;
+    color: white;
+
+    border: none;
+    border-radius: 4px;
+
+    padding: 9px 18px;
+
+    font-size: 14px;
+}
+
+
+/* FEATURES */
+
+.features {
+    height: 80px;
+
+    display: flex;
+    gap: 16px;
+
+    padding: 16px;
+}
+
+.feature {
+    flex: 1;
+
+    background-color: #ddd;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 4px;
+
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+
+footer {
+    height: 56px;
+
+    background-color: #333;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+}

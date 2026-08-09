@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Phần đầu */
+header {
+    background-color: #087ff5;
+    color: white;
+    text-align: center;
+    padding: 45px 0;
+}
+
+header h1 {
+    margin: 0 0 25px;
+    font-size: 36px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 18px;
+}
+
+/* Phần giới thiệu */
+main {
+    height: 245px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+main img {
+    width: 175px;
+    height: 175px;
+
+    border-radius: 50%;
+    border: 3px solid #087ff5;
+
+    object-fit: cover;
+}
+
+main p {
+    width: 550px;
+    font-size: 17px;
+}
+
+/* Phần cuối */
+footer {
+    height: 75px;
+
+    background-color: #f1f1f1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+}
+
+footer a {
+    margin: 0 5px;
+}
